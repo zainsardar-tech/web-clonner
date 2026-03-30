@@ -62,10 +62,3 @@ Use this tool only on websites you own, have permission to test, or are legally 
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
-
-## Author
-
-Maintained by zainsardar-tech.
-
-- LinkedIn: https://linkedin.com/in/zain-sardar
-- Website: https://zasolpk.com
